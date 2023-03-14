@@ -1,9 +1,9 @@
 [![Eng](https://img.shields.io/badge/Eng--_?style=social)](eng/eng_Home.md)
 [![Ukr](https://img.shields.io/badge/Ukr-вибрано-_?style=flat)](Home.md)
 
-# About us
-Hi!
-We are the UrlShortener project. We've only recently started! Anyway, in the future, this page will be filled with documentation, code, and various diagrams.
-So, to the diagrams, namely, what is our goal and, in general, what is the theme of this repository:
+# Про нас
+Привіт!  
+Ми проект UrlShortener. Нещодавно ми лиш розпочали свою діяльність, але в подальшому ця сторінка наповнюватиметься, та буде наповнюватись, документацією, кодом та різними діаграммами.  
+Отож, до діаграм, а саме, яку ціль ми переслідуємо і, загалом, яка тематика цього репозиторію: 
 
 ![Img](src/GeneralInfo.excalidraw.png)
