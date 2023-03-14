@@ -1,5 +1,5 @@
-[![Eng](https://img.shields.io/badge/Eng-selected-_?style=flat)](eng/eng_Home.md)
-[![Ukr](https://img.shields.io/badge/Ukr--_?style=social)](../Home.md)
+[![Eng](https://img.shields.io/badge/Eng-selected-_?style=flat)](./Main.md)
+[![Ukr](https://img.shields.io/badge/Ukr--_?style=social)](../%D0%93%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D0%B0.md)
 
 # About us
 Hi!
