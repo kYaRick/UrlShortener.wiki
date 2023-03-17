@@ -8,6 +8,10 @@
     <summary>Обговорення #1</summary>
     <img atl="Замальовка оговорення 1 не знайдена!" src="src/Meeting1.excalidraw.png"/>
 </details>
+<details>
+    <summary>Обговорення #2</summary>
+    <img atl="Замальовка оговорення 1 не знайдена!" src="src/Meeting2.excalidraw.png"/>
+</details>
 
 Попередній план "Успішного успіху" виглядає наступним чином  
 
